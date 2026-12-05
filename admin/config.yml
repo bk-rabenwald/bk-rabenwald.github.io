@@ -103,9 +103,10 @@ collections:
           - { label: 'Frühschoppen (grün)', value: fruehschoppen }
           - { label: 'Kirchenkonzert', value: kirchenkonzert }
           - { label: 'Sonstige Veranstaltung', value: sonstige }
-      - { label: Datum, name: datum, widget: datetime, time_format: false, format: 'YYYY-MM-DD', date_format: 'DD.MM.YYYY' }
-      - { label: Beginn, name: beginn, widget: string, required: false, hint: 'z. B. 19:30', pattern: ['^([01]?\d|2[0-3]):[0-5]\d$', 'Bitte als Uhrzeit, z. B. 19:30'] }
-      - { label: Ort, name: ort, widget: string, hint: 'z. B. Sport- und Kultursaal Anger' }
+      - { label: Datum, name: datum, widget: datetime, time_format: false, format: 'YYYY-MM-DD', date_format: 'DD.MM.YYYY', hint: 'Bei mehrtägigen Veranstaltungen der erste Tag.' }
+      - { label: bis, name: bis, widget: datetime, time_format: false, format: 'YYYY-MM-DD', date_format: 'DD.MM.YYYY', required: false, hint: 'Nur bei mehrtägigen Veranstaltungen: der letzte Tag. Sonst leer lassen.' }
+      - { label: Beginn, name: beginn, widget: string, required: false, hint: 'z. B. 19:30 (bei mehrtägigen: Beginn am ersten Tag)', pattern: ['^([01]?\d|2[0-3]):[0-5]\d$', 'Bitte als Uhrzeit, z. B. 19:30'] }
+      - { label: Ort, name: ort, widget: string, required: false, hint: 'z. B. Sport- und Kultursaal Anger. Gibt es keinen festen Ort, einfach leer lassen.' }
       - { label: Eintritt, name: eintritt, widget: string, required: false, hint: 'z. B. VVK € 10, AK € 14, Kinder bis 14 frei' }
       - { label: Plakat, name: plakat, widget: image, required: false, hint: 'Plakat als Bild (JPG/PNG). PDF bitte vorher als Bild speichern.' }
       - { label: Kurzfassung, name: zusammenfassung, widget: text, required: false, hint: 'Ein Satz für Startseite und Terminliste.' }

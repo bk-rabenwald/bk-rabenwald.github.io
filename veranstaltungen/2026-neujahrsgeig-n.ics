@@ -21,10 +21,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-neujahrsgeig-n@bergkapelle-rabenwald.at
-DTSTAMP:20261205T170814Z
+DTSTAMP:20261205T172912Z
 DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261229
 SUMMARY:Neujahrsgeig'n – Bergkapelle Rabenwald
-LOCATION:-
 DESCRIPTION:https://www.bergkapelle-rabenwald.at/veranstaltungen/2026-neuja
  hrsgeig-n/
 URL:https://www.bergkapelle-rabenwald.at/veranstaltungen/2026-neujahrsgeig-
