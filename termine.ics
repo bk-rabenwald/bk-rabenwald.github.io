@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:SHAP_5047add3-06a4-44d0-afe6-6027bb624d2b@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;TZID=Europe/Vienna:20261212T131500
 SUMMARY:Lebinger Advent – Bergkapelle Rabenwald
 LOCATION:Lebing
@@ -34,16 +34,19 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_b609f644-2cc6-4430-956e-2a4068f08a2f@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261229
 SUMMARY:Neujahrsgeign – Bergkapelle Rabenwald
-DESCRIPTION:https://www.bergkapelle-rabenwald.at/termine/
-URL:https://www.bergkapelle-rabenwald.at/termine/
+LOCATION:-
+DESCRIPTION:https://www.bergkapelle-rabenwald.at/veranstaltungen/2026-neuja
+ hrsgeig-n/
+URL:https://www.bergkapelle-rabenwald.at/veranstaltungen/2026-neujahrsgeig-
+ n/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_20bfd633-2400-4d02-803b-b1f2969dfadf@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;TZID=Europe/Vienna:20270306T193000
 SUMMARY:Frühjahrskonzert – Bergkapelle Rabenwald
 LOCATION:Sport- und Kultursaal Anger
@@ -54,7 +57,7 @@ URL:https://www.bergkapelle-rabenwald.at/veranstaltungen/2027-fruehjahrskon
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_212ea42b-c684-4caf-9cec-673b3f4148e0@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;TZID=Europe/Vienna:20270321T083000
 SUMMARY:Palmsonntag Prozession – Bergkapelle Rabenwald
 DESCRIPTION:https://www.bergkapelle-rabenwald.at/termine/
@@ -62,7 +65,7 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_84a02a02-c663-49d1-9957-54fcfddf88d9@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;TZID=Europe/Vienna:20270530T090000
 SUMMARY:Pfarrfest Anger – Bergkapelle Rabenwald
 LOCATION:Südtiroler Pl.\, Anger
@@ -71,7 +74,7 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_14b90735-4cbc-4154-a2ef-e2037679a31b@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;VALUE=DATE:20270606
 SUMMARY:Frühschoppen Bergkapelle Rabenwald – Bergkapelle Rabenwald
 DESCRIPTION:https://www.bergkapelle-rabenwald.at/termine/
@@ -79,7 +82,7 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_da14571b-765c-49fc-bc55-766709865dda@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;TZID=Europe/Vienna:20270613T084500
 SUMMARY:Vatertagsmesse – Bergkapelle Rabenwald
 LOCATION:Hauptpl. 17\, Anger
@@ -88,7 +91,7 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_39821143-f9c1-4fb6-b4fc-893905814b5b@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;TZID=Europe/Vienna:20270718T100000
 SUMMARY:Frühschoppen FF Viertelfeistritz – Bergkapelle Rabenwald
 LOCATION:Viertelfeistritz 1\, 8184
@@ -97,7 +100,7 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_82afbeb0-7bf8-4ad3-ba70-b5ca017352f5@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;TZID=Europe/Vienna:20270822T094500
 SUMMARY:Bartholomä Prozession Stubenberg – Bergkapelle Rabenwald
 LOCATION:Stubenberg 87\, Stubenberg am See
@@ -106,7 +109,7 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_c68f1cfc-7aac-4552-8100-1bf807bbd137@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;VALUE=DATE:20270911
 SUMMARY:BMT Koglhof – Bergkapelle Rabenwald
 DESCRIPTION:https://www.bergkapelle-rabenwald.at/termine/
@@ -114,7 +117,7 @@ URL:https://www.bergkapelle-rabenwald.at/termine/
 END:VEVENT
 BEGIN:VEVENT
 UID:SHAP_c6c0c152-f59f-4a18-ab1d-c136741781ab@bergkapelle-rabenwald.at
-DTSTAMP:20261130T134146Z
+DTSTAMP:20261205T170814Z
 DTSTART;VALUE=DATE:20270918
 SUMMARY:180 Jahre Stixpeter - Frühschoppen – Bergkapelle Rabenwald
 LOCATION:Unterfeistritz 17\, Floing
